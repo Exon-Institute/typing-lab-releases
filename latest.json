@@ -1,1 +1,6 @@
-{"notes":"Exon Typing Lab 1.0.2 — custom menu bar (File/View/Window/Help, no Edit menu, no Developer Tools), redesigned 2-column welcome screen with typing illustration, dashboard fixes (trial badge no longer overlaps slider, dead space removed, default filter Both languages), posture slider hands approach from the bottom, Urdu keyboard fix (English letter top-left, Urdu character centred, long ligatures scale so nothing clips). Works 100% offline. English free forever; Urdu is a 60-day free trial.","sha256":"98a972cb6f07943ed0c5359222f69e45d09c550530704d569531bf910b06b7c6","url":"https://github.com/exoninstitute/typing-lab-releases/releases/tag/v1.0.2","version":"1.0.2"}
+{
+  "notes": "Exon Typing Lab 1.0.3 \u2014 Video Lessons card on the Home screen, new ergonomic posture illustration, feature-card badges, Urdu ligature fix (long ligatures scale so nothing clips), blank-screen fix (full unpruned build), updater now points at the Exon-Institute organization. Works 100% offline. English free forever; Urdu is a 60-day free trial.",
+  "sha256": "612a2604603c6ae30388686175b1cb5c780f6cae855fa916ef6e178dffde2cb4",
+  "url": "https://github.com/Exon-Institute/typing-lab-releases/releases/tag/v1.0.3",
+  "version": "1.0.3"
+}
