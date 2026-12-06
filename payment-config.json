@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-06",
+  "purchaseUrl": "https://github.com/Exon-Institute/typing-lab-releases/releases/latest",
+  "card": {
+    "label": "Bank Card",
+    "checkoutUrl": "",
+    "note": "Card checkout link (to be added)"
+  },
+  "bankTransfer": {
+    "bankName": "Bank Name (to be added)",
+    "accountTitle": "Bix Solve",
+    "accountNumber": "",
+    "iban": "PK00 XXXX 0000 0000 0000 0000",
+    "referenceInstructions": "Use your Device ID as the payment reference, then send the payment receipt to Bix Solve so your Activation Key can be issued."
+  }
+}
