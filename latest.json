@@ -1,6 +1,6 @@
 {
-  "notes": "Exon Typing Lab 1.0.3 \u2014 Video Lessons card on the Home screen, new ergonomic posture illustration, feature-card badges, Urdu ligature fix (long ligatures scale so nothing clips), blank-screen fix (full unpruned build), updater now points at the Exon-Institute organization. Works 100% offline. English free forever; Urdu is a 60-day free trial.",
-  "sha256": "612a2604603c6ae30388686175b1cb5c780f6cae855fa916ef6e178dffde2cb4",
-  "url": "https://github.com/Exon-Institute/typing-lab-releases/releases/tag/v1.0.3",
-  "version": "1.0.3"
+  "version": "1.0.5",
+  "url": "https://github.com/Exon-Institute/typing-lab-releases/releases/tag/v1.0.5",
+  "sha256": "8a8a6a8f8b6fb752d39287b7a85ae8694ea77f253727dee65269f2ace1783832",
+  "notes": "Typing Key \u2014 purchase screen fix: QR code, EasyPaisa account details and Proceed to Buy now work reliably, even offline. Full 30-day free trial with all 23 lessons and Speed Tests unlocked. Works 100% offline."
 }
